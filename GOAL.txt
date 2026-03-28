@@ -1,0 +1,42 @@
+Milestone 1: Data Acquisition (The Fetcher)
+Your goal is to get raw data from the internet and bring it into your Python environment.
+The Task: Register for a NewsAPI key. Use the requests library to send a GET request to their "Everything" endpoint.
+The Challenge: Filter the search by a specific keyword (like "Nvidia" or "Apple") and ensure you are only pulling articles from the last 30 days.
+The Output: A JSON object printed in your console containing a list of article titles and descriptions.
+
+
+
+
+
+
+
+
+
+
+
+Milestone 2: Data Structuring (The Organizer)
+Raw JSON is messy. AI/ML engineers work with structured tables.
+
+The Task: Import the Pandas library. Convert your list of dictionaries (from Milestone 1) into a DataFrame.
+
+The Challenge: Clean the data. Drop any rows where the description is missing or says "[Removed]". Rename the columns to something clean like Headline and Date.
+
+The Output: Save this cleaned table as a .csv file in your project folder.
+
+Milestone 3: The Scoring Logic (The Analyzer)
+This is where the "intelligence" happens. You need to create a way to "grade" the news.
+
+The Task: Create two Python lists: positive_words and negative_words.
+
+The Challenge: Write a function that loops through every headline in your DataFrame. If a positive word is found, give that row a +1. If negative, -1. Store these scores in a new column called Sentiment_Score.
+
+The Output: A printout of the "Average Sentiment Score" for the brand you chose.
+
+Milestone 4: Visualization & CLI (The Presentation)
+Recruiters need to see the results instantly.
+
+The Task: Use Matplotlib or Seaborn to create a simple Bar Chart or Pie Chart showing the distribution of Positive vs. Negative news.
+
+The Challenge: Make the script interactive using input(). The user should be able to type a brand name in the terminal, and the script should run all milestones and pop up the chart.
+
+The Output: A professional-looking chart and a "Main" script that ties everything together.
